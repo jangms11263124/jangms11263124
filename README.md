@@ -62,7 +62,7 @@
   - 내 티켓 상태별 카드와 메뉴 잠금 규칙, 양도 마켓 등록·취소, 알림함
   - 타이머가 있는 화면의 위젯 테스트, 프론트엔드 326개 파일 코드·주석 정리
 - **배운 것**: 326개 파일을 한꺼번에 정리할 수 있었던 건 테스트 860개가 있어서였습니다. 그 뒤로는 첫 기능부터 테스트를 같이 씁니다
-- **기술**: `Flutter` `Dart` `dio` `Hive` `Firebase Cloud Messaging`
+- **기술**: `Flutter` `Dart` `dio` `flutter_secure_storage` `Firebase Cloud Messaging`
 
 ### [싸스케 — 실시간 화상 노래방](https://github.com/jangms11263124/ssasukae)
 
@@ -72,9 +72,9 @@
 - **역할**: Frontend · AI 파트 기획
 - **한 일**:
   - **보컬 오디오 엔진**(Web Audio API): 반주와 마이크 채널을 나눠 반주 키와 목소리 이펙트를 따로 조절
-  - **RNNoise(WASM) 노이즈 억제** 검증·이식, SoundTouch AudioWorklet으로 실시간 템포·피치 변경
+  - **RNNoise(WASM) 노이즈 억제** 검증·이식, 공연 중 엔진 믹스를 송출 트랙으로 교체(replaceTrack)
   - 손 제스처로 음정·템포를 바꾸는 **제스처 DSP 인터랙션**
-  - 수성전 카드 연출, 방 입장부터 공연까지의 흐름, AI 피드백·마이페이지 화면
+  - 카드 히트 컷인 연출, 공연 방 레이아웃 개편과 재입장·새로고침 안정화, AI 피드백·마이페이지 화면
   - AI 파트(STT + RAG 가창 피드백) 기획, 결선 발표 자료 제작
 - **배운 것**: 반주 키를 바꾸면 목소리까지 같이 바뀌던 문제를 믹싱 콘솔이 채널을 나누는 방식을 공부해서 병렬 라우팅으로 다시 짰습니다. 이펙트를 하나 더 붙여 덮기보다 신호 흐름부터 다시 그려야 한다는 걸 이때 배웠습니다
 - **기술**: `Next.js` `React` `TypeScript` `Tailwind CSS` `Web Audio API` `OpenVidu(WebRTC)`
