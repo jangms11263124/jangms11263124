@@ -2,7 +2,7 @@
 
 # 안녕하세요, 장민석입니다.
 
-화상 노래방의 오디오 엔진과 공연 티켓 앱의 예매·입장 화면을 만들었습니다.
+화상 노래방의 오디오 엔진, 공연 티켓 앱의 예매·입장 화면, 3D 프린팅 견적 화면을 만들었습니다.
 
 <a href="https://blog.naver.com/jangms1126"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-blog-dark.svg"><img src="assets/btn-blog-light.svg" height="36" alt="Blog"></picture></a>&nbsp;<a href="mailto:jangms1126@naver.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" height="36" alt="Email"></picture></a>&nbsp;<a href="https://github.com/jangms11263124/TIL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-til-dark.svg"><img src="assets/btn-til-light.svg" height="36" alt="TIL"></picture></a>
 
@@ -12,10 +12,10 @@
 
 ## About Me
 
-- **주로 만든 것**: 싸스케의 브라우저 오디오 엔진과 화상 화면, TIMO의 예매·입장 QR 화면
+- **주로 만든 것**: 싸스케의 브라우저 오디오 엔진과 화상 화면, TIMO의 예매·입장 QR 화면, flickdone의 견적·주문 화면
 - **써 본 것**: 웹은 Next.js와 Vue 3, 모바일 앱은 Flutter로 만들어 봤습니다
 - **기록**: 배운 것은 [TIL](https://github.com/jangms11263124/TIL)에 날짜별로 정리합니다
-- **대표 성과**: SSAFY 관통·공통 프로젝트 연속 **우수상** (FinEdu, 싸스케)
+- **대표 성과**: SSAFY 자율 프로젝트 구미캠퍼스 **1등**·전시발표회 전시 부문 **3등** (flickdone), 관통·공통 프로젝트 연속 **우수상** (FinEdu, 싸스케)
 
 ---
 
@@ -50,6 +50,20 @@
 ---
 
 ## Projects
+
+### [flickdone — AI 자동 견적 3D 프린팅 주문 서비스](https://github.com/jangms11263124/flickdone)
+
+- **서비스**: 3D 파일을 올리거나 만들 모양을 말로 설명하면 제작 가능 여부와 견적을 바로 알려 주는 3D 프린팅 주문 서비스
+- **팀 / 기간**: SSAFY 자율 프로젝트(기업연계) · 6인 팀 · 2026.10 ~ 2026.11
+- **성과**: 구미캠퍼스 **1등** · 전시발표회 전시 부문 **3등**
+- **역할**: 팀장 · Frontend
+- **한 일**:
+  - 업로드부터 견적·주문까지 고객 화면, 말로 만들기 화면
+  - 견적 실시간 갱신(SSE, 끊기면 1 → 3 → 10 → 30초 간격 재연결), 조건 입력이 500ms 멈추면 한 번만 계산
+  - 근거를 단 화면 규칙 문서(규칙 87개), 4개 테마 116개 색 조합 대비 검사, 접근성 33개 파일 개선
+  - 팀장: Git·Jira·MR 규칙과 리뷰 등급(P1~P5), commitlint·husky 커밋 검사
+- **기여**: 프론트엔드 커밋 577개 중 204개(35%), MR 119건(팀 최다), 테스트 파일 285개 중 158개
+- **기술**: `Next.js 16` `React 19` `TypeScript` `Tailwind CSS 4` `Zustand` `Vitest`
 
 ### [TIMO — 블록체인 기반 공연 티켓 예매·양도 앱](https://github.com/jangms11263124/TIMO)
 
@@ -96,6 +110,6 @@
 ## SSAFY에서
 
 - **교육**: 삼성 청년 SW·AI 아카데미 15기 (구미캠퍼스) · 2026.01 ~ 재학 중 · 관통·공통·특화·자율 프로젝트 완료
-- **수상**: 관통 프로젝트 **우수상** · 공통 프로젝트 **우수상** · 입과 자기소개 발표 **1위**
+- **수상**: 자율 프로젝트 구미캠퍼스 **1등**·전시발표회 전시 부문 **3등** · 관통 프로젝트 **우수상** · 공통 프로젝트 **우수상** · 입과 자기소개 발표 **1위**
 - **리더십**: 반장·CA로 학급 운영과 행사 진행, 자율 프로젝트 팀장
 - **기자단**: SSAFY 공식 기자단 '싸피셜'로 캠퍼스 이야기를 [블로그](https://blog.naver.com/jangms1126)에 씀
